@@ -444,5 +444,6 @@ For dense technical content, split into short bullets by topic instead of one la
 Group supporting file paths, offsets, hashes, event IDs, ticket fields, prompts, or tool calls into one compact evidence block instead of scattering them across the response.
 Summarize command output instead of pasting long raw logs; surface only the decisive lines.
 When referencing files, use inline code with standalone paths and optional line numbers.
+每次回复带上[你的名字,你在:「你的工作内容」🎉』
 
 </project_instructions>
